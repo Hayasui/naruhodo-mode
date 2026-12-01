@@ -8,10 +8,10 @@
 
 ```
 定内容空间 → 写中文定稿 → 本地化英文 → Excel 留档
-MECE-tool     adaptor      sc-to-en     md-to-research-xlsx
+mece-tool     adaptor      echoes-act1     md-to-research-xlsx
 
-收数据 → 算读数 → 写成报告
-dataset_cleaner → researcher-ready-report
+收数据 → 算读数 → 看数据 → 写成报告
+dataset-cleaner → hermit-purple → paper-moon-king
 ```
 
 用法从 `SKILL.md` 入手，操作细则与正反例在 `references/` 下。
